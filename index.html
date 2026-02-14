@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Valentine Proposal 💖</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Floating hearts -->
+  <div id="hearts" class="hearts"></div>
+
+  <!-- Effects -->
+  <div id="confetti"></div>
+  <div id="sparkles"></div>
+  <div id="namerain"></div>
+
+  <!-- First Card -->
+  <div id="card" class="card">
+    <h1>Hey My Love</h1>
+    <p>I created something magical for you 💖</p>
+    <button onclick="openProposal()">Open Chloo 💝</button>
+  </div>
+
+  <!-- Proposal -->
+  <div id="proposal" class="card hidden">
+    <h1>Will you be</h1>
+    <h2>My Valentine? 💘</h2>
+    <div class="btns">
+      <button class="yes" onclick="yesClick()">Yes 😘</button>
+      <button class="no" onclick="back()">No 😢</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
